@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+    <div class="padre">
+        <header>
+            <table class="tabladeheader">
+                <tr>
+                    <td class="logo"><img src="../img/logo.png" alt="logo"></td>
+                    <td class="titulo"><i>Artista</i></td>
+                </tr>
+            </table>
+        <nav>
+            <table class="tablademenu">
+                <tr>
+                    <td><a href="../index.html" class="cajamen">Inicio</a></td>
+                    <td><a href="../pag/bio.html" class="cajamen">Biografía</a></td>
+                    <td><a href="../pag/obras.html" class="cajamen">Obras</a></td>
+                    <td><a href="../pag/estilo.html" class="cajamen">Estilo</a></td>
+                    <td><a href="../pag/tabla.html" class="cajamen">Tabla</a></td>
+                    <td><a href="#" class="cajamen">Formulario</a></td>
+                    <td><a href="../pag/contacto.html" class="cajamen">Contacto</a></td>
+                </tr>
+            </table>
+        </header>
+        </nav>
+        <section class="contenido">
+            <div class="introduccion">
+                <h2>Formulario sobre Vincent van Gogh</h2>
+            </div>
+            <div class="introduccion1">
+                <form class="formulario">
+                <label>Nombre:</label><br>
+                <input type="text" name="nombre" required><br><br>
+                <label>Edad:</label><br>
+                <input type="number" name="edad" min="1"><br><br>
+                <label>¿Te gusta Van Gogh?</label><br>
+                <input type="radio" name="gusta" value="si"> Sí<br>
+                <input type="radio" name="gusta" value="no"> No<br><br>
+                <label>Obra favorita:</label><br>
+                <select name="obra">
+                    <option>La noche estrellada</option>
+                    <option>Los girasoles</option>
+                    <option>Terraza de café de noche</option>
+                    <option>Autorretrato</option>
+                </select><br><br>
+                <label>¿Qué te transmite su arte?</label><br>
+                <input type="checkbox" name="emocion" value="felicidad"> Felicidad<br>
+                <input type="checkbox" name="emocion" value="tristeza"> Tristeza<br>
+                <input type="checkbox" name="emocion" value="calma"> Calma<br>
+                <input type="checkbox" name="emocion" value="inspiracion"> Inspiración<br><br>
+                <label>Comentario:</label><br>
+                <textarea name="comentario" rows="4"></textarea><br><br>
+                <input type="submit" value="Enviar">
+            </div>
+            </form>
+        </section>
+        <footer>
+            <h5>Esta página fue hecho por: </h5>
+            <p>Sergio Luis Chaambi Flores</p>
+            <p>UMSA - 2026</p>
+        </footer>
+    </div>
+</body>
+</html>
